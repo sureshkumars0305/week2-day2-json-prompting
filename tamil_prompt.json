@@ -1,0 +1,27 @@
+{
+  "subject": "A woman wearing a Kanchipuram silk saree",
+  "setting": {
+    "place": "Madurai Meenakshi Temple",
+    "era": "Present Day",
+    "time_of_day": "Morning"
+  },
+  "lighting": "Soft natural Morning light",
+  "camera": {
+    "shot": "close-up",
+    "lens": "35mm",
+    "angle": "Eye level"
+  },
+  "palette": [
+    "Gold",
+    "Green",
+    "Red"
+  ],
+  "style": "Photorealistic Tamil cultural scene",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "Blurry image",
+    "Modern western clothing",
+    "Low quality",
+    "Text on image"
+  ]
+}
